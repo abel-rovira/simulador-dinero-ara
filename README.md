@@ -24,8 +24,6 @@ Borrador funcional en PHP para simular una maquina de efectivo conectable por RE
 
 El estado se guarda en `storage/state.json`.
 
-Para este primer borrador no hace falta MariaDB. Si quieres, en el siguiente paso lo pasamos a MariaDB manteniendo la misma API.
-
 ## Requisitos
 
 - PHP 8.0 o superior
