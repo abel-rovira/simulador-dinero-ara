@@ -1,0 +1,17 @@
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .php .html .htm .css .js .json .xml .txt
+
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule ^index\.php(/.*)?$ - [L]
+RewriteRule ^$ index.php [QSA,L]
+RewriteRule ^api(/.*)?$ index.php [QSA,L]
+RewriteRule ^(.+)$ index.php [QSA,L]
+</IfModule>

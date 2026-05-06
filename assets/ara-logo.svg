@@ -1,0 +1,15 @@
+<svg width="560" height="160" viewBox="0 0 560 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="araRule" x1="22" y1="108" x2="240" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8F1D2C"/>
+      <stop offset="0.55" stop-color="#B6852D"/>
+      <stop offset="1" stop-color="#25221D"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 104L62 36L100 104H82L74 88H50L42 104H24ZM56 74H68L62 61L56 74Z" fill="#25221D"/>
+  <path d="M118 104V38H157C171 38 181 46 181 59C181 68 176 75 167 79L185 104H164L149 83H136V104H118ZM136 68H154C160 68 164 65 164 60C164 55 160 52 154 52H136V68Z" fill="#25221D"/>
+  <path d="M196 104L234 36L272 104H254L246 88H222L214 104H196ZM228 74H240L234 61L228 74Z" fill="#25221D"/>
+  <path d="M22 120H276" stroke="url(#araRule)" stroke-width="5"/>
+  <path d="M22 132H144" stroke="#25221D" stroke-width="2"/>
+  <text x="156" y="136" fill="#69635A" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="1.7">SIMULADOR DE EFECTIVO</text>
+</svg>

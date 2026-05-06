@@ -1,0 +1,45 @@
+# IDE y sistema
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+Thumbs.db
+Desktop.ini
+
+# Dependencias y caches
+vendor/
+node_modules/
+.phpunit.cache/
+.cache/
+
+# Estado local del simulador
+storage/*.json
+storage/instances/
+!storage/.gitkeep
+
+# Logs y temporales
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+*key*.txt
+*secret*.txt
+*.pem
+*.pfx
+
+# Builds y paquetes
+dist/
+build/
+release/
+*.zip
+*.tar
+*.tar.gz
+*.7z
